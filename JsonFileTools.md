@@ -2,10 +2,10 @@
 > These tools are specfic to json files and allow for you to interact with json files in different ways
 
 ## Available Tools
-* `editor` - This returns an instance of @acegoal07/json-editor's json file editor
-* `readFile` - This returns an object of the file you specified allowing it to be referenced
-* `readAllFiles` - This returns either a map or array of data from json files within a directory
-* `getFiles` - This searches a directory and a array list of files that are json files
+* `editor` - Returns an instance of @acegoal07/json-editor's json file editor
+* `readFile` - Returns an object of the file you specified allowing it to be referenced
+* `readAllFiles` - Returns either a map or array of data from json files within a directory
+* `getFiles` - Searches a directory and a array list of files that are json files
 
 
 ***
@@ -45,7 +45,7 @@ const data = JsonFiletools().readFile("file.json");
 
 ***
 ## readAllFiles
-> **Desciption** - 
+> **Desciption** -  Returns either a map or array of data from json files within a directory
 
 **Paramaters:**
 * `dir {String}` - The path to the directory you want to read all the files from 
@@ -65,14 +65,17 @@ const map = JsonFileTools().readAllFiles("jsonFile", "Array");
 
 ***
 ## getFiles
-> **Desciption** - 
+> **Desciption** - Searches a directory and a array list of files that are json files
 
 **Paramaters:**
-* `dir {String}` - 
+* `dir {String}` - The path to the directory you want to search for json files
 
 **Returns:**
+* `Array` - Returns an array filled with the names of files that are json files in a directory
 
 **Example:**
 ```js
+const { JsonFileTools } = require("@acegoal07/file-tools");
 
+const data = JsonFileTools().getFiles("files");
 ```
