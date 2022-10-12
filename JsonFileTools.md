@@ -6,7 +6,6 @@
 * `readAllFiles` - Returns either a map or array of data from json files within a directory
 * `getFiles` - Searches a directory and a array list of files that are json files
 
-
 ***
 ## editor
 > **Desciption** - Returns an instance of @acegoal07/json-editor's json file editor
