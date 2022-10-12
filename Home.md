@@ -19,8 +19,8 @@ const JsonData = JsonFileTools().readFile("hello.json");
 
 > As of the moment there are only 2 sections of tools Universal and Json more will come as the package is updated, if there are any tools you would like added please recomend them and i shall work on adding the tools to the package
 
-## UniversalFileTools
+## <a href="https://github.com/acegoal07/file-tools/wiki/UniversalFileTools">UniversalFileTools</a>
 > These tools are available to use on all file types and shouldnt have any issues performing tasks with diffrent file types
 
-## JsonFileTools
+## <a href="https://github.com/acegoal07/file-tools/wiki/JsonFileTools">JsonFileTools</a>
 > These tools are specific to Json file and you will run into errors if you try and use tools with othe file types
