@@ -14,3 +14,32 @@
 * `writeCopy` - Writes the data from one file to another
 * `getFileType` - Returns an array of file names with the specified file type
 
+***
+## createFile
+> **Desciption** - Creates a file at the location you provided
+
+**Paramaters:**
+* `path {String}` - The path to where you want to create the file
+* `data {Anything}` - The data you want to put in the file
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+UniversalFileTools().createFile("file.txt", "Hello World!");
+```
+
+***
+## deleteFile
+> **Desciption** - Deletes the file you specify
+
+**Paramaters:**
+* `path {String}` - The path to file you want to delete
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+UniversalFileTools().deleteFile("file.txt");
+```
+
