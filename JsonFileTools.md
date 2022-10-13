@@ -58,7 +58,7 @@ const { JsonFileTools } = require("@acegoal07/file-tools");
 // Map return
 const map = JsonFileTools().readAllFiles("jsonFile");
 // Array return
-const map = JsonFileTools().readAllFiles("jsonFile", "Array");
+const array = JsonFileTools().readAllFiles("jsonFile", "Array");
 ```
 
 ***
