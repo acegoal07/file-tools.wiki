@@ -45,6 +45,39 @@ UniversalFileTools().deleteFile("file.txt");
 
 ***
 ## moveFile
+> **Desciption** - Moves the file from the old location to the new location 
+
+**Paramaters:**
+* `path {String}` - The path to the file you want to move
+* `newDir {String}` - The path to the folder you want to move the file to
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+UniversalFileTools().moveFile("file.txt", "files/file.txt");
+```
+
+***
+## copyFile
+> **Desciption** - Duplicates the file you specify
+
+**Paramaters:**
+* `path {String}` - The path to the file you want to copy
+* `copyPath {String}` - The path to the location you want the new file saved
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+// Just create copy duplicate of the file in the same directory
+UniversalFileTools().copyFile("file.txt");
+// Creates a copy with a new name or location
+UniversalFileTools().copyFile("file.txt", "files/newFile.txt");
+```
+
+***
+## 
 > **Desciption** - 
 
 **Paramaters:**
@@ -53,6 +86,7 @@ UniversalFileTools().deleteFile("file.txt");
 ```js
 const { UniversalFileTools } = require("@acegoal07/file-tools");
 ```
+
 
 ***
 ## 
