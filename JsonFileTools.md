@@ -1,10 +1,10 @@
 > These tools are specfic to json files and allow for you to interact with json files in different ways
 
 ## Available Tools
-* `editor` - Returns an instance of @acegoal07/json-editor's json file editor
-* `readFile` - Returns an object of the file you specified allowing it to be referenced
-* `readAllFiles` - Returns either a map or array of data from json files within a directory
-* `getFiles` - Searches a directory and a array list of files that are json files
+* <a href="#editor">`editor`</a> - Returns an instance of @acegoal07/json-editor's json file editor
+* <a href="#readFile">`readFile`</a> - Returns an object of the file you specified allowing it to be referenced
+* <a href="#readAllFiles">`readAllFiles`</a> - Returns either a map or array of data from json files within a directory
+* <a href="#getFiles">`getFiles`</a> - Searches a directory and a array list of files that are json files
 
 ***
 ## editor
