@@ -1,7 +1,7 @@
 > These tools can be used to on all file types
 
 ## Available Tools
-* `createFile` - Creates a file at the location you provided
+* `<a href="#createFile">createFile</a>` - Creates a file at the location you provided
 * `deleteFile` - Deletes the file you specify
 * `moveFile` - Moves the file from the old location to the new location
 * `copyFile` - Duplicates the file you specify
