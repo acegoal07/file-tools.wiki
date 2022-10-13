@@ -77,7 +77,7 @@ UniversalFileTools().copyFile("file.txt", "files/newFile.txt");
 ```
 
 ***
-## 
+## renameFile
 > **Desciption** - 
 
 **Paramaters:**
@@ -85,6 +85,8 @@ UniversalFileTools().copyFile("file.txt", "files/newFile.txt");
 **Example:**
 ```js
 const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+UniversalFileTools().renameFile("file.txt", "newName.txt")
 ```
 
 
