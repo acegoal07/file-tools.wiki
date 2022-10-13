@@ -43,6 +43,28 @@ const { UniversalFileTools } = require("@acegoal07/file-tools");
 UniversalFileTools().deleteFile("file.txt");
 ```
 
+***
+## moveFile
+> **Desciption** - 
+
+**Paramaters:**
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+```
+
+***
+## 
+> **Desciption** - 
+
+**Paramaters:**
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+```
+
 
 # More to be added
 
