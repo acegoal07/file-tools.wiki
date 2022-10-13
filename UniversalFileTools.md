@@ -2,17 +2,17 @@
 
 ## Available Tools
 * <a href="#createFile">`createFile`</a> - Creates a file at the location you provided
-* `deleteFile` - Deletes the file you specify
-* `moveFile` - Moves the file from the old location to the new location
-* `copyFile` - Duplicates the file you specify
-* `renameFile` - Renames the specified file to the new provided name
-* `fileExists` - Returns a boolean whether or not the file exists
-* `dirExists` - Returns a boolean whether or not the directory exists
-* `createDir` - Creates a folder where you specify
-* `readFile` - Returns the data from the file you specify
-* `writeFile` - Writes data to the file you specify
-* `writeCopy` - Writes the data from one file to another
-* `getFileType` - Returns an array of file names with the specified file type
+* <a href="#deleteFile">`deleteFile`</a> - Deletes the file you specify
+* <a href="#moveFile">`moveFile`</a> - Moves the file from the old location to the new location
+* <a href="#copyFile">`copyFile`</a> - Duplicates the file you specify
+* <a href="#renameFile">`renameFile`</a> - Renames the specified file to the new provided name
+* <a href="#fileExists">`fileExists`</a> - Returns a boolean whether or not the file exists
+* <a href="#dirExists">`dirExists`</a> - Returns a boolean whether or not the directory exists
+* <a href="#createDir">`createDir`</a> - Creates a folder where you specify
+* <a href="#readFile">`readFile`</a> - Returns the data from the file you specify
+* <a href="#writeFile">`writeFile`</a> - Writes data to the file you specify
+* <a href="#writeCopy">`writeCopy`</a> - Writes the data from one file to another
+* <a href="#getFileType">`getFileType`</a> - Returns an array of file names with the specified file type
 
 ***
 ## createFile
