@@ -167,17 +167,12 @@ UniversalFileTools().deleteDir("folder", true);
 
 **Paramaters:**
 * `dir {String}` - The path to the directory
-* `force {Boolean}` - Used to enable force deleting on folders containing items
 
 **Example:**
 ```js
 const { UniversalFileTools } = require("@acegoal07/file-tools");
 
-// Without force
 UniversalFileTools().deleteDir("folder");
-
-// With force
-UniversalFileTools().deleteDir("folder", true);
 ```
 
 ***
