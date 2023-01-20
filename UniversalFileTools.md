@@ -9,6 +9,8 @@
 * <a href="#fileExists">`fileExists`</a> - Returns a boolean whether or not the file exists
 * <a href="#dirExists">`dirExists`</a> - Returns a boolean whether or not the directory exists
 * <a href="#createDir">`createDir`</a> - Creates a folder where you specify
+* <a href="#deleteDir">`deleteDir`</a> - Deletes the specified folder
+* <a href="#isDirEmpty">`isDirEmpty`</a> - Checks whether or not the specified folder contains files
 * <a href="#readFile">`readFile`</a> - Returns the data from the file you specify
 * <a href="#writeFile">`writeFile`</a> - Writes data to the file you specify
 * <a href="#writeCopy">`writeCopy`</a> - Writes the data from one file to another
@@ -138,6 +140,44 @@ console.log(UniversalFileTools().fileExists("folder"));
 const { UniversalFileTools } = require("@acegoal07/file-tools");
 
 UniversalFileTools().createDir("folder");
+```
+
+***
+## deleteDir
+> **Desciption** - Deletes the specified folder
+
+**Paramaters:**
+* `dir {String}` - The path to the directory
+* `force {Boolean}` - Used to enable force deleting on folders containing items
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+// Without force
+UniversalFileTools().deleteDir("folder");
+
+// With force
+UniversalFileTools().deleteDir("folder", true);
+```
+
+***
+## isDirEmpty
+> **Desciption** - Checks whether or not the specified folder contains files
+
+**Paramaters:**
+* `dir {String}` - The path to the directory
+* `force {Boolean}` - Used to enable force deleting on folders containing items
+
+**Example:**
+```js
+const { UniversalFileTools } = require("@acegoal07/file-tools");
+
+// Without force
+UniversalFileTools().deleteDir("folder");
+
+// With force
+UniversalFileTools().deleteDir("folder", true);
 ```
 
 ***
