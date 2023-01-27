@@ -10,7 +10,6 @@
 * <a href="#readFile">`readFile`</a> - Returns the data from the file you specify
 * <a href="#writeFile">`writeFile`</a> - Writes data to the file you specify
 * <a href="#writeCopy">`writeCopy`</a> - Writes the data from one file to another
-* <a href="#getFileType">`getFileType`</a> - Returns an array of file names with the specified file type
 
 ***
 ## createFile
@@ -172,22 +171,4 @@ FileTools().writeFile("file.txt", "Hello World!");
 const { FileTools } = require("@acegoal07/file-tools");
 
 FileTools().writeCopy("layout.txt", "newFile.txt");
-```
-
-***
-## getFileType
-> **Description** - Returns an array of file names with the specified file type
-
-**Parameters:**
-* `dir {String}` - The path to the directory you want to search
-* `fileType {String}` - The file type you want to get the names of
-
-**Returns:**
-* `Array` - An array filled with all the names of the files
-
-**Example:**
-```js
-const { FileTools } = require("@acegoal07/file-tools");
-
-console.log(FileTools().getFileTypes("txtFiles", "txt"));
 ```
