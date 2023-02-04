@@ -6,6 +6,9 @@
 * <a href="#deleteDir">`deleteDir`</a> - Deletes the specified folder
 * <a href="#isDirEmpty">`isDirEmpty`</a> - Checks whether or not the specified folder contains files
 * <a href="#getFileType">`getFileType`</a> - Returns an array of file names with the specified file type
+* <a href="#renameDir">`renameDir`</a> - Renames the specified directory to the new name
+* <a href="#moveDir">`moveDir`</a> - Move the directory to a new specified location
+* <a href="#copyDir">`copyDir`</a> - Used to make a copy of a directory
 
 ***
 ## dirExists
@@ -31,6 +34,9 @@ console.log(DirectoryTools().fileExists("folder"));
 **Parameters:**
 * `dir {String}` - The path to where you want the folder created
 
+**Returns:**
+* `DirectoryTools` - An instance of DirectoryTools
+
 **Example:**
 ```js
 const { DirectoryTools } = require("@acegoal07/file-tools");
@@ -45,6 +51,9 @@ DirectoryTools().createDir("folder");
 **Parameters:**
 * `dir {String}` - The path to the directory
 * `force {Boolean}` - Used to enable force deleting on folders containing items
+
+**Returns:**
+* `DirectoryTools` - An instance of DirectoryTools
 
 **Example:**
 ```js
@@ -63,6 +72,9 @@ DirectoryTools().deleteDir("folder", true);
 
 **Parameters:**
 * `dir {String}` - The path to the directory
+
+**Returns:**
+* `Boolean` - Whether or not the directory is empty
 
 **Example:**
 ```js
@@ -87,93 +99,77 @@ DirectoryTools().deleteDir("folder");
 const { DirectoryTools } = require("@acegoal07/file-tools");
 
 console.log(DirectoryTools().getFileTypes("txtFiles", "txt"));
-```> These tools can be used edit and manipulate directories
-
-## Available Tools
-* <a href="#dirExists">`dirExists`</a> - Returns a boolean whether or not the directory exists
-* <a href="#createDir">`createDir`</a> - Creates a folder where you specify
-* <a href="#deleteDir">`deleteDir`</a> - Deletes the specified folder
-* <a href="#isDirEmpty">`isDirEmpty`</a> - Checks whether or not the specified folder contains files
-* <a href="#getFileType">`getFileType`</a> - Returns an array of file names with the specified file type
-
-***
-## dirExists
-> **Description** - Returns a boolean whether or not the directory exists
-
-**Parameters:**
-* `dir {String}` - The path to the directory you want to check
-
-**Returns:**
-* `Boolean` - Returns a true or false for whether the directory you checked exists or not
-
-**Example:**
-```js
-const { DirectoryTools } = require("@acegoal07/file-tools");
-
-console.log(DirectoryTools().fileExists("folder"));
 ```
 
 ***
-## createDir
-> **Description** - Creates a folder where you specify
-
-**Parameters:**
-* `dir {String}` - The path to where you want the folder created
-
-**Example:**
-```js
-const { DirectoryTools } = require("@acegoal07/file-tools");
-
-DirectoryTools().createDir("folder");
-```
-
-***
-## deleteDir
-> **Description** - Deletes the specified folder
+## renameDir
+> **Description** - Renames the specified directory to the new name
 
 **Parameters:**
 * `dir {String}` - The path to the directory
-* `force {Boolean}` - Used to enable force deleting on folders containing items
+* `newName {String}` - The new name you want to give the directory
+
+**Returns:**
+* `DirectoryTools` - An instance of DirectoryTools
 
 **Example:**
 ```js
 const { DirectoryTools } = require("@acegoal07/file-tools");
 
-// Without force
-DirectoryTools().deleteDir("folder");
-
-// With force
-DirectoryTools().deleteDir("folder", true);
+DirectoryTools().renameDir("test/testDir", "newFolderName");
 ```
 
 ***
-## isDirEmpty
-> **Description** - Checks whether or not the specified folder contains files
+## moveDir
+> **Description** - Move the directory to a new specified location
 
 **Parameters:**
 * `dir {String}` - The path to the directory
+* `newDir {String}` - The new path of the directory
+* `settings {Object}` - Additional settings that can be used in the process
+
+**Additional Settings**
+* `overwrite {Boolean}` - whether or not to overwrite a folder or file with the same name
+
+**Returns:**
+* `DirectoryTools` - An instance of DirectoryTools
 
 **Example:**
 ```js
 const { DirectoryTools } = require("@acegoal07/file-tools");
 
-DirectoryTools().deleteDir("folder");
+// Without addition settings
+DirectoryTools().moveDir("test", "folder/test");
+
+// With addition settings
+DirectoryTools().moveDir("test", "folder/test", {overwrite: true});
 ```
 
 ***
-## getFileType
-> **Description** - Returns an array of file names with the specified file type
+## copyDir
+> **Description** - Used to make a copy of a directory
 
 **Parameters:**
-* `dir {String}` - The path to the directory you want to search
-* `fileType {String}` - The file type you want to get the names of
+* `dir {String}` - The path to the directory
+* `copyDir {String}` - The to the copy directory
+* `settings {Object}` - Additional settings that can be used in the process
+
+**Additional Settings**
+* `overwrite {Boolean}` - whether or not to overwrite a folder or file with the same name
 
 **Returns:**
-* `Array` - An array filled with all the names of the files
+* `DirectoryTools` - An instance of DirectoryTools
 
 **Example:**
 ```js
 const { DirectoryTools } = require("@acegoal07/file-tools");
 
-console.log(DirectoryTools().getFileTypes("txtFiles", "txt"));
+// without specified copyDir
+DirectoryTools().copyDir("test");
+
+// Without addition settings
+DirectoryTools().copyDir("test", "folder/test");
+
+// With addition settings
+DirectoryTools().moveDir("test", "folder/test", {overwrite: true});
 ```
